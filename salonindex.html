@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Glow Beauty Salon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Glow Beauty Salon</h1>
+    <p>Enhancing Your Natural Beauty</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<section id="about">
+    <h2>About Our Salon</h2>
+    <p>
+        Glow Beauty Salon provides professional makeup, hair, and nail services.
+        We focus on quality, hygiene, and customer satisfaction. 
+          
+    </p>
+    <p> 
+         Elegance comes from being as beautiful inside as outside
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services & Prices</h2>
+
+    <div class="service-box">
+        <img src="images/makeup.jpg" alt="Makeup" width="300" height="300">
+        <h3>Makeup</h3>
+        <p>Party Makeup – <strong>6000Rs</strong></p>
+        <p>Bridal Makeup – <strong>12000Rs</strong></p>
+        <p>Natural Makeup – <strong>3000Rs</strong></p>
+    </div>
+
+    <div class="service-box">
+        <img src="images/nails.jpg" alt="Nails"  width="300" height="300">
+        <h3>Nail Services</h3>
+        <p>Manicure – <strong>1000Rs</strong></p>
+        <p>Pedicure – <strong>1000Rs</strong></p>
+        <p>Nail Art – <strong>2000Rs</strong></p>
+    </div>
+
+    <div class="service-box">
+        <img src="images/hair.jpg" alt="Hair Style"  width="300" height="300">
+        <h3>Hairstyles</h3>
+        <p>Haircut – <strong>800Rs</strong></p>
+        <p>Hair Styling – <strong>1500Rs</strong></p>
+        <p>Hair Coloring – <strong>2000R</strong></p>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Our Salon</h2>
+    <div class="gallery">
+        <img src="images/salon1.jpg" alt="Salon Image"  width="300" height="300">
+        <img src="images/salon2.jpg" alt="Salon Image"  width="300" height="300">
+      <p>
+    Glow Beauty Salon is dedicated to providing an exceptional beauty experience 
+    for every client. 
+      </p>
+      <p>Our professional team specializes in hair styling, makeup, 
+    and nail care, ensuring you leave looking and feeling your best.
+      </p>
+      <p>
+       We prioritize quality, hygiene, and personalized service in a relaxing and welcoming environment. 
+      </p>
+      <p>
+    Whether it’s a special occasion or everyday pampering, we are here to make you shine.
+      </p>
+      </div>
+</section>
+
+<section id="contact">
+    <h2>Contact & Address</h2>
+    
+<p>📞 <a href="tel:+917676196382">Call Us</a></p>
+<p>📧 <a href="mailto:glowbeautysalon@gmail.com">Email Us</a></p>
+
+    <p><strong>Address:</strong> 123 Beauty Street, Banglore, India</p>
+</section>
+
+<section id="feedback">
+    <h2>Give Your Feedback</h2>
+
+    <form id="feedbackForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <textarea id="message" rows="4" placeholder="Your Feedback" required></textarea>
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <p id="successMsg"></p>
+</section>
+
+<section id="appointment">
+    <h2>Book Appointment</h2>
+
+    <form id="appointmentForm">
+        <input type="text" id="appName" placeholder="Your Name" required>
+
+        <input type="tel" id="appPhone" placeholder="Phone Number" required>
+
+        <input type="date" id="appDate" required>
+
+        <input type="time" id="appTime" required>
+
+        <select id="appService" required>
+            <option value="">Select Service</option>
+            <option>Makeup</option>
+            <option>Nail Service</option>
+            <option>Hairstyle</option>
+        </select>
+
+        <button type="submit">Book Appointment</button>
+    </form>
+
+    <p id="appMsg"></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Glow Beauty Salon. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
